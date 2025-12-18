@@ -1,0 +1,21 @@
+{
+  "name": "insight-weaver",
+  "version": "1.0.0",
+  "description": "AI-powered note analysis and insight generation for Obsidian",
+  "main": "main.js",
+  "scripts": {
+    "build": "esbuild src/main.ts --bundle --format=cjs --platform=browser --target=es2020 --outfile=main.js --minify --external:obsidian",
+    "build:watch": "esbuild src/main.ts --bundle --format=cjs --platform=browser --target=es2020 --outfile=main.js --watch --external:obsidian"
+  },
+  "dependencies": {
+    "obsidian": "latest",
+    "openai": "^4.0.0",
+    "@anthropic-ai/sdk": "^0.17.0",
+    "@google/generative-ai": "^0.14.0"
+  },
+  "devDependencies": {
+    "@types/node": "^16.0.0",
+    "esbuild": "^0.18.0",
+    "typescript": "^5.0.0"
+  }
+}
